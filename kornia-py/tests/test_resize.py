@@ -2,8 +2,7 @@ from pathlib import Path
 import kornia_rs as K
 import numpy as np
 
-# TODO: inject this from elsewhere
-DATA_DIR = Path(__file__).parents[2] / "tests" / "data"
+from conftest import DATA_DIR
 
 
 def test_resize():

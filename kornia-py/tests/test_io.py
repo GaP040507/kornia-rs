@@ -7,8 +7,7 @@ import kornia_rs as K
 import torch
 import numpy as np
 
-# TODO: inject this from elsewhere
-DATA_DIR = Path(__file__).parents[2] / "tests" / "data"
+from conftest import DATA_DIR
 
 
 # use this to test the write and read functions

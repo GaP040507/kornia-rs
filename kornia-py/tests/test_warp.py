@@ -1,10 +1,8 @@
 from pathlib import Path
+import numpy as np
 import kornia_rs as K
 
-import numpy as np
-
-# TODO: inject this from elsewhere
-DATA_DIR = Path(__file__).parents[2] / "tests" / "data"
+from conftest import DATA_DIR
 
 
 def test_warp_affine():
